@@ -1,3 +1,5 @@
+uvicorn scanner.web.app:app --reload --host 0.0.0.0 --port 8001
+
 # Triple Screen NSE Scanner
 
 Production-ready, agentic NSE stock scanner that implements Dr. Alexander Elder’s Triple Screen Trading System from *Trading for a Living*.
