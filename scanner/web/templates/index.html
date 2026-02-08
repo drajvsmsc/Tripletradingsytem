@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Triple Screen Scanner</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Triple Screen Scanner</h1>
+        <p>Runs the Elder Triple Screen scan with Groww + YFinance fallback.</p>
+      </header>
+
+      <section class="controls">
+        <label>
+          Universe
+          <input type="text" id="universe" placeholder="NIFTY500" value="NIFTY500" />
+        </label>
+        <label>
+          As-of (YYYY-MM-DD)
+          <input type="date" id="asof" />
+        </label>
+        <label>
+          Mode
+          <input type="text" id="mode" placeholder="swing" value="swing" />
+        </label>
+        <button id="run">Run Scan</button>
+      </section>
+
+      <section class="status">
+        <div id="status">Idle.</div>
+      </section>
+
+      <section class="results">
+        <h2>Long Candidates</h2>
+        <div id="long-table" class="table"></div>
+
+        <h2>Short Candidates</h2>
+        <div id="short-table" class="table"></div>
+      </section>
+
+      <section class="outputs">
+        <h2>Outputs</h2>
+        <pre id="outputs"></pre>
+        <a href="/report" target="_blank">Open HTML Report</a>
+      </section>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
